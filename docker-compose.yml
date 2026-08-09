@@ -1,0 +1,19 @@
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://te:te@postgres:5432/te_support
+      JWT_SECRET: change-me
+    depends_on:
+      - postgres
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: te_support
+      POSTGRES_USER: te
+      POSTGRES_PASSWORD: te
+    ports:
+      - "5432:5432"

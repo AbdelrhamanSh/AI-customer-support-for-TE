@@ -1,0 +1,38 @@
+[
+  {
+    "id": "kb_internet_001",
+    "title": "Home Internet Troubleshooting",
+    "category": "Internet / Home Broadband",
+    "content": "For home internet issues, ask the customer to verify router power, check the Internet/DSL indicator, restart the router, and wait two minutes. If service remains unavailable, create a technical ticket and escalate when the customer reports a prolonged outage or repeated failed troubleshooting."
+  },
+  {
+    "id": "kb_mobile_001",
+    "title": "Mobile Data Troubleshooting",
+    "category": "Mobile Internet",
+    "content": "For mobile data problems, confirm mobile data is enabled, airplane mode is off, the device is restarted, and the customer's bundle is active. If data remains unavailable, route to mobile technical support."
+  },
+  {
+    "id": "kb_billing_001",
+    "title": "Billing and Payment Complaints",
+    "category": "Billing / Payment",
+    "content": "For billing complaints, never request or expose passwords or full payment-card information. Ask for a transaction/reference number when available. If a payment appears duplicated, pending, or incorrectly charged, create a billing investigation ticket."
+  },
+  {
+    "id": "kb_recharge_001",
+    "title": "Recharge Problems",
+    "category": "Recharge",
+    "content": "For recharge issues, retain the transaction reference. If the customer was charged but balance did not update, create a recharge complaint. Avoid telling the customer to repeat the payment while the first transaction is unresolved."
+  },
+  {
+    "id": "kb_sim_001",
+    "title": "SIM and Line Support",
+    "category": "SIM / Line",
+    "content": "For SIM or line issues, perform basic troubleshooting and verify account ownership through the authorized customer process. Damaged or blocked SIMs may require replacement or additional verification."
+  },
+  {
+    "id": "kb_escalation_001",
+    "title": "Escalation Policy",
+    "category": "General",
+    "content": "Escalate when confidence is low, the customer explicitly asks for a human, there are repeated failed troubleshooting attempts, the complaint is critical, or the issue requires an internal system/account action unavailable to the chatbot."
+  }
+]
